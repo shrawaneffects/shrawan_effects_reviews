@@ -1,0 +1,26 @@
+{
+  "name": "shrawan-effects-reviews-gen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered Google Review Generator for Shrawan Effects",
+  "scripts": {
+    "dev": "node server/dev-runner.mjs",
+    "dev:next": "next dev",
+    "dev:api": "node server/local-api.mjs",
+    "build": "next build",
+    "preview": "node server/preview-server.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:api": "node tests/api.test.mjs"
+  },
+  "dependencies": {
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "typescript": "^5.8.2"
+  }
+}
